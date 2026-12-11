@@ -9,6 +9,12 @@ We are the Janky Jingle Crew, a group of makers who come together every year to 
 
 ## Previous years
 
+### 2025: [South Pole Levitator](https://janky-jingle-crew.com/SouthPoleLevitator/)
+
+[![South Pole Levitator](https://img.youtube.com/vi/B3FScckztUA/0.jpg)](https://www.youtube.com/watch?v=B3FScckztUA)
+
+(Press thumbnail to watch demo video)
+
 ### 2024: [North Pole Circuit](https://janky-jingle-crew.com/NorthPoleCircuit/)
 
 [![North Pole Circuit](https://img.youtube.com/vi/rN7HYXmgxzk/0.jpg)](https://www.youtube.com/watch?v=rN7HYXmgxzk)
